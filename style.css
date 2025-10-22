@@ -8,10 +8,9 @@ body {
 #main {
     display: flex;
     flex-direction: column;
-    border: 2px solid black;
+    border: 2px solid rgb(205, 129, 205);
     background-color: rgb(228, 209, 228);
     box-shadow: 0 8px 20px rgb(186, 166, 186);
-     /*rgb(233, 213, 233)*/
     border-radius: 10px;
     width: 200px;
     margin-top: 250px;
@@ -34,13 +33,13 @@ button {
     font-size: 20px;
     border-radius: 6px;
     text-align: right;
+    border: 2px solid rgb(205, 129, 205);
 }
 
 #main div:not(:first-child) {
     display: flex;
     justify-content: space-between;
 }
-
 /*попросила помощи у чата, мой вариант не работал*/
 /*мой вариант*/
 /*#str2, #str3, #str4, #str5 {
