@@ -1,0 +1,64 @@
+body {
+    background-color: rgb(229, 225, 238);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#main {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    background-color: rgb(228, 209, 228);
+    box-shadow: 0 8px 20px rgb(186, 166, 186);
+     /*rgb(233, 213, 233)*/
+    border-radius: 10px;
+    width: 200px;
+    margin-top: 250px;
+    padding: 15px;
+    gap: 15px;
+}
+
+#main div {
+    display: flex;
+    justify-content: space-around;
+}
+
+button {
+    width: 40px;
+}
+
+#input {
+    width: 100%;
+    height: 50px;
+    font-size: 20px;
+    border-radius: 6px;
+    text-align: right;
+}
+
+#main div:not(:first-child) {
+    display: flex;
+    justify-content: space-between;
+}
+
+/*попросила помощи у чата, мой вариант не работал*/
+/*мой вариант*/
+/*#str2, #str3, #str4, #str5 {
+    display: flex;
+    justify-content: space-between;
+}*/
+
+button {
+    width: 40px;
+    height: 30px;
+    font-size: 16px;
+    border-radius: 6px;
+    border-color: rgb(205, 129, 205);
+    background-color: rgb(255, 246, 254);
+    box-shadow: 0 2px 4px rgb(186, 166, 186);
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(255, 229, 255);
+}
